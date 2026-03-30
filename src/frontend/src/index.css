@@ -1,0 +1,68 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: "BricolageGrotesque";
+  src: url("/assets/fonts/BricolageGrotesque.woff2") format("woff2");
+  font-display: swap;
+  font-weight: 200 800;
+}
+
+@font-face {
+  font-family: "Figtree";
+  src: url("/assets/fonts/Figtree.woff2") format("woff2");
+  font-display: swap;
+  font-weight: 300 900;
+}
+
+@layer base {
+  :root {
+    --radius: 0.75rem;
+    --background: 0.12 0.015 265;
+    --foreground: 0.95 0.01 260;
+    --card: 0.17 0.018 265;
+    --card-foreground: 0.95 0.01 260;
+    --popover: 0.2 0.02 265;
+    --popover-foreground: 0.95 0.01 260;
+    --primary: 0.65 0.22 265;
+    --primary-foreground: 0.98 0 0;
+    --secondary: 0.22 0.02 265;
+    --secondary-foreground: 0.9 0.01 260;
+    --muted: 0.2 0.015 265;
+    --muted-foreground: 0.6 0.02 265;
+    --accent: 0.55 0.25 290;
+    --accent-foreground: 0.98 0 0;
+    --destructive: 0.65 0.22 15;
+    --destructive-foreground: 0.98 0 0;
+    --border: 0.3 0.02 265;
+    --input: 0.25 0.02 265;
+    --ring: 0.65 0.22 265;
+    --chart-1: 0.65 0.22 265;
+    --chart-2: 0.65 0.2 200;
+    --chart-3: 0.7 0.18 160;
+    --chart-4: 0.7 0.2 330;
+    --chart-5: 0.7 0.2 50;
+    --sidebar: 0.15 0.015 265;
+    --sidebar-foreground: 0.95 0.01 260;
+    --sidebar-primary: 0.65 0.22 265;
+    --sidebar-primary-foreground: 0.98 0 0;
+    --sidebar-accent: 0.22 0.02 265;
+    --sidebar-accent-foreground: 0.9 0.01 260;
+    --sidebar-border: 0.3 0.02 265;
+    --sidebar-ring: 0.65 0.22 265;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  html {
+    color-scheme: dark;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: "Figtree", system-ui, sans-serif;
+  }
+}
